@@ -392,8 +392,8 @@ header {
   font-size: 3.8rem;
   padding-bottom: 24px;
 }
-.about-data p {
-  font-size: 24px;
+.about-p p {
+  font-size: 20px;
   text-align: justify;
   font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
     "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
